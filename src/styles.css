@@ -47,7 +47,8 @@ code { font-size: 13px; background: var(--chip); padding: 0 4px; border-radius: 
 .top nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
 .who { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; white-space: nowrap; }
 .avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--chip); color: var(--fg); display: grid; place-items: center; font-size: 12px; font-weight: 700; }
-@media (max-width: 720px) { .top { flex-wrap: wrap; } .top nav { order: 3; flex-basis: 100%; } .who .who-name { display: none; } }
+@media (max-width: 1440px) { .who .who-name, .logout-text { display: none; } }
+@media (max-width: 1180px) { .top { flex-wrap: wrap; } .top nav { order: 3; flex-basis: 100%; } .who { margin-left: auto; } .cart { top: 118px; max-height: calc(100vh - 134px); } }
 
 /* ---- 画面の骨組み ---- */
 .page { max-width: 1400px; margin: 0 auto; padding: 24px max(20px, env(safe-area-inset-left)) 40px; }

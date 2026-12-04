@@ -99,7 +99,7 @@ export default function App() {
   return (
     <AppContext.Provider value={data}>
       <header className="top no-print">
-        <a className="brand" href="#/order"><span className="brand-mark" aria-hidden="true">ま</span>まちより 発注</a>
+        <a className="brand" href="#/order"><span className="brand-mark" aria-hidden="true">城</span>城下町マルシェ発注管理</a>
         <nav aria-label="メニュー">
           {NAV.filter(n => !n.admin || isAdmin).map(n => (
             <a key={n.path} href={'#/' + n.path} aria-current={page === n.path || (page === 'sheets' && n.path === 'history') ? 'page' : undefined}>
@@ -108,7 +108,7 @@ export default function App() {
         </nav>
         <span className="who"><span className="avatar" aria-hidden="true">{(profile.name || profile.email || '?').slice(0, 1)}</span>
           <span className="who-name">{profile.name || profile.email}</span></span>
-        <button className="btn small quiet" onClick={() => supabase.auth.signOut()}><Icon name="logout" />ログアウト</button>
+        <button className="btn small quiet" onClick={() => supabase.auth.signOut()} title="ログアウト" aria-label="ログアウト"><Icon name="logout" /><span className="logout-text">ログアウト</span></button>
       </header>
       <main className="page">
         {!allowed ? <p className="muted">この画面は管理者だけが使えます。</p>
